@@ -5,41 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formula 1</title>
     <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
 
-    <!-- ВЕРХНИЙ БАННЕР -->
     <header class="top-banner">
         <div class="left-logo-container">
-            <img src="{{ url_for('static', filename='img/f1_logo.png') }}" alt="F1 Logo" class="logo">
+            <img src="/static/img/f1_logo.png" alt="F1 Logo" class="logo">
         </div>
         <div class="banner-text">History</div>
-        <img src="{{ url_for('static', filename='img/redbull_logo.png') }}" alt="Red Bull" class="right-logo">
+        <img src="/static/img/redbull_logo.png" alt="Red Bull" class="right-logo">
     </header>
 
-    <!-- КНОПКА МЕНЮ -->
     <button class="open-btn" onclick="toggleMenu()">☰ </button>
 
-    <!-- БОКОВОЕ МЕНЮ -->
     <div class="sidebar" id="mySidebar">
         <button class="close-btn" onclick="toggleMenu()">×</button>
-        <a href="/"><img src="{{ url_for('static', filename='img/icon_f1.png') }}" class="menu-icon"> history</a>
-        <a href="/parts"><img src="{{ url_for('static', filename='img/icon_car.png') }}" class="menu-icon"> Parts</a>
-        <a href="/pilots"><img src="{{ url_for('static', filename='img/icon_helmet.png') }}" class="menu-icon"> Pilots</a>
-        <a href="/treck"><img src="{{ url_for('static', filename='img/icon_track.png') }}" class="menu-icon"> track</a>
+        <a href="/"><img src="/static/img/icon_f1.png" class="menu-icon"> History</a>
+        <a href="/parts"><img src="/static/img/icon_car.png" class="menu-icon"> Parts</a>
+        <a href="/pilots"><img src="/static/img/icon_helmet.png" class="menu-icon"> Pilots</a>
+        <a href="/treck"><img src="/static/img/icon_track.png" class="menu-icon"> Tracks</a>
     </div>
 
-    <!-- СТРЕЛКИ -->
-    <button class="arrow-btn left-arrow" onclick="prevSlide()">❮</button>
-    <button class="arrow-btn right-arrow" onclick="nextSlide()">❯</button>
-
-    <!-- МАШИНА -->
     <div class="car-container">
-        <img src="{{ url_for('static', filename='img/redbull.png') }}" alt="F1 Car" class="car" id="mainCar">
+        <img src="/static/img/redbull.png" alt="F1 Car" class="car" id="mainCar">
     </div>
 
-    <!-- НАБОР 1 (Твой первый текст) -->
     <div class="slides-container" id="slide1">
         <div class="info-box top-left">
             <h3>The appearance of formula </h3>
@@ -68,10 +59,9 @@ The season consists of weekends: practice sessions, qualifying on Saturday, and 
         </div>
     </div>
 
-    <!-- НАБОР 2 (Твой второй текст) -->
     <div class="slides-container hidden-slide" id="slide2">
         <div class="info-box top-left">
-            <h3>formula 1 and Russia</h3>
+            <h3>formula I and Russia</h3>
             <p>Russia entered Formula 1 late, but with great flair. In 2010, Vitaly Petrov became the first Russian driver in the series, and in 2011 he made it onto the podium in Abu Dhabi. He was followed by Daniil Kvyat, who made it onto the podium at the 2019 German Grand Prix. Since 2014, the Russian Grand Prix has been held in Sochi on the Olympic track, where Hamilton, Bottas, and Verstappen have all won. In 2022, the contract with the promoter was terminated: there have been no Russian races since then, and Mazepin, who made his debut in 2021 for Haas, lost his place in the team. Now the compatriots are competing in lower series — Formula 2 and Formula 3.</p>
         </div>
         <div class="info-box top-right">
@@ -91,28 +81,29 @@ The sport reached its true scale under Bernie Ecclestone: he secured collective 
         </div>
     </div>
 
-    <!-- НАБОР 3 (Заглушки) -->
     <div class="slides-container hidden-slide" id="slide3">
         <div class="info-box top-left">
-            <h3>The Unlucky Green</h3>
-            <p>This is a myth. The British paddock still distrusts the colour green. The curse, they say, came from the twenties, when cars painted green went down in history through their crashes. The belief ran so deep that even great designers avoided liveries of that shade: the car could be any colour at all — just not green. One team owner, the story goes, once ordered a green livery as a joke — and changed it back before the first race, declaring that jokes in racing end at the first corner.</p>
+            <h3>Заголовок 1 (Эпоха 3)</h3>
+            <p>Здесь будет текст для третьей эпохи.</p>
         </div>
         <div class="info-box top-right">
-            <h3>The Number That Doesn't Exist</h3>
-            <p>This is a myth. Formula 1 has no number 13. The regulations don't forbid it — teams simply never take it. It began after the war, when a car carrying that number crashed and took its driver with it. More than seventy years have passed, yet no team owner will put a thirteen on his car. The paddock is a place of the overly cautious: people who trust aerodynamics to the fourth decimal place — and still walk around the number thirteen.</p>
+            <h3>Заголовок 2 (Эпоха 3)</h3>
+            <p>Здесь будет текст для третьей эпохи.</p>
         </div>
         <div class="info-box bottom-left">
-            <h3>The Master of Maranello</h3>
-            <p>This is a myth. Workers at the Ferrari factory say the old man, Enzo, still walks his workshops at night. Not as a frightening ghost — as a host, checking on the work. They say that when a car turns out badly, in the morning a red note is found on the drawings, written in someone's hand: "Not good enough." The mechanics of Maranello don't laugh at this story — they simply nod and keep working. And before a difficult Grand Prix, some of them still touch the plaque with his name by the entrance.</p>
+            <h3>Заголовок 3 (Эпоха 3)</h3>
+            <p>Здесь будет текст для третьей эпохи.</p>
         </div>
         <div class="info-box bottom-right">
-            <h3>The Curse of the Track That Waits</h3>
-            <p>This is a myth. At Imola, there is a corner called Tamburello — the very one where Ayrton Senna's engine fell silent in 1994. Locals say the track has been "watching" ever since, watching anyone who passes the memorial too quickly. And there is something strange, indeed: flowers, candles and Brazilian flags lie at Senna's memorial year after year, brought by strangers arriving from all over the world. The locals are certain: as long as the track accepts these flowers, it stays calm. This is not a legend about speed — it is a legend about memory. The quietest legend of the paddock.</p>
+            <h3>Заголовок 4 (Эпоха 3)</h3>
+            <p>Здесь будет текст для третьей эпохи.</p>
         </div>
     </div>
 
-    
+    <button class="arrow-btn left-arrow" onclick="prevSlide()">❮</button>
+    <button class="arrow-btn right-arrow" onclick="nextSlide()">❯</button>
 
-    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <audio id="bgMusic" src="/static/song.mp3/fon.mp3" loop></audio>
+    <script src="/static/script.js"></script>
 </body>
 </html>
